@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;700&display=swap" rel="stylesheet">
+  <script src="script.js" type="text/javascript"></script>
+  <title>Все фильмы</title>
+</head>
+<body>
+  <div class="html">
+  <header>
+    <div class="logo">
+      <img src="foto/icon.png" alt="Логотип">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Главная</a></li>
+        <li><a href="#">Фильмография</a></li>
+        <li><a href="../bio/Tarantino.html">Биография</a></li>
+        <li><a href="#top3">Награды</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <div class="content">
+      <div class="title-search">
+        <h1><b>ВСЕ ФИЛЬМЫ</b></h1>
+        <div class="search-container">
+          <input type="text" id="film-info" placeholder="Поиск фильма...">
+          <button class="search" onclick="searchMovies()">Найти</button>
+        </div>
+      </div>
+    <div class="filters">
+      <button class="genre" onclick="filterMovies('Все')">Все</button>
+      <button class="genre" onclick="filterMovies('вестрн')">Вестерн</button>
+      <button class="genre" onclick="filterMovies('триллер')">Триллер</button>
+      <button class="genre" onclick="filterMovies('криминал')">Криминал</button>
+      <button class="genre" onclick="filterMovies('драма')">Драма</button>
+      <button class="genre" onclick="filterMovies('боевик')">Боевик</button>
+      <button class="genre" onclick="filterMovies('военный')">Военный</button>
+      <button class="genre" onclick="filterMovies('комедия')">Комедия</button>     
+</div>
+
+    <div class="film">
+      <a href="films/псы.html" data-title="Бешенные псы" data-genres="триллер, криминал, все"><img class="gallery" src="foto/псы.png">
+              <div class="film-info">
+                <h3>Бешенные псы</h3>
+                  <p>Триллер, криминал
+                  <br>Рейтинг: 8.3</p>
+              </div></a>
+
+      <a href="films/чтиво.html" data-title="Криминальное чтиво" data-genres="триллер, драма, криминал, все"><img class="gallery" src="foto/чтиво.png">
+              <div class="film-info">
+               <h3>Криминальное чтиво</h3>
+                 <p>Криминал, драма
+                 <br>Рейтинг: 8.9</p>
+              </div></a>
+
+      <a href="films/Доказательство.html" data-title="Доказательство смерти" data-genres="триллер, боевик, все"><img class="gallery" src="foto/Доказательство.png">
+              <div class="film-info">
+                <h3>Доказательство смерти</h3>
+                  <p>Боевик, триллер<br>Рейтинг: 7.1</p>
+              </div></a>
+
+      <a href="films/Билл.html" data-title="Убить Билла" data-genres="Боевик, триллер, все"><img class="gallery" src="foto/Билл.png">
+          <div class="film-info">
+            <h3>Убить Билла</h3>
+            <p>Боевик, триллер<br>Рейтинг: 8.2</p>
+          </div></a>
+
+      <a href="films/Билл.html" data-title="Убить Билла 2" data-genres="Боевик, триллер, все"><img class="gallery" src="foto/Билл2.png">
+          <div class="film-info">
+            <h3>Убить Билла 2</h3>
+            <p>Боевик, триллер<br>Рейтинг: 8.2</p>
+          </div></a>
+
+      <a href="films/восьмерка.html" data-title="Омерзительная восьмерка" data-genres="Вестрн, триллер, криминал, все"><img class="gallery" src="foto/восьмерка.png">
+          <div class="film-info">
+            <h3>Омерзительная восьмерка</h3>
+            <p>Вестрн, триллер<br>Рейтинг: 8.0</p>
+          </div></a>
+
+      <a href="films/Бесславные.html" data-title="Бесславные ублюдки " data-genres="Военный, драма, все"><img class="gallery" src="foto/Бесславные.png">
+          <div class="film-info">
+            <h3>Бесславные ублюдки </h3>
+            <p>Военный, драма<br>Рейтинг: 8.0</p>
+          </div></a>
+
+      <a href="#" data-title="Джанго освобожденный" data-genres="Вестрн, боевик, все"><img class="gallery" src="foto/джанго.png">
+          <div class="film-info">
+            <h3>Джанго освобожденный</h3>
+            <p>Вестрн, боевик<br>Рейтинг: 8.2</p>
+          </div></a>
+
+      <a href="#" data-title="Джеки Браун" data-genres="криминал, драма, триллер, все"><img class="gallery" src="foto/браун.png">
+          <div class="film-info">
+            <h3>Джеки Браун</h3>
+            <p>криминал, драма, триллер<br>Рейтинг: 7.5</p>
+          </div></a>
+
+          <a href="#" data-title="Однажды в Голливуде" data-genres="комедия, драма, триллер, все"><img class="gallery" src="foto/однажды.png">
+          <div class="film-info">
+            <h3>Однажды в… Голливуде</h3>
+            <p>комедия, драма, триллер<br>Рейтинг: 7.6</p>
+          </div></a>
+
+          <a href="#" data-title="Четыре комнаты" data-genres="комедия, все"><img class="gallery" src="foto/комната.png">
+          <div class="film-info">
+            <h3>Четыре комнаты</h3>
+            <p>комедия<br>Рейтинг: 7.7</p>
+          </div></a>
+
+    </div>
+  </div>
+</div>
+    <footer>
+        <p>&copy; 2024 Квентин Тарантино. Чинтанова Акмарал</p>
+    </footer>
+
+</body>
+</html>

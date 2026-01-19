@@ -1,0 +1,236 @@
+body {
+  max-width: 100%;
+  font-family: jost;
+}
+
+html {
+   scroll-behavior: smooth; 
+}
+.html {
+  margin: 0 auto;
+  max-width: 1500px;
+  height:100%;
+  background-color:#F0EEDD;
+  align-items: center;
+  font-family: Jost;
+}
+
+:root {
+  background-color: #F0EEDD;
+}
+
+
+a {
+  color: #494945;
+  text-decoration: none;
+  transition: color 0.3s linear;
+}
+
+  a:hover {
+  color: #BE4035;
+}
+
+header {
+  margin: 50px 170px 50px 150px;
+  background-color: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 50px;
+  margin-left: 5px;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-left: 50px;
+}
+
+nav ul li a {
+  color: #494945;
+  text-decoration: none;
+  font-family: 'Jost', sans-serif;
+  font-size: 15pt;
+}
+
+nav ul li a:hover {
+  color: #BE4035;
+}
+
+.container {
+  display: flex;
+  width: 1230px;
+}
+
+.text {
+  float: left;
+  margin-left: 150px;
+
+  color: #BE4035;
+  font-size: 28pt;
+}
+.container p {
+  color: #494945;
+  font-size: 18pt;
+
+}
+.container span {
+  margin-left: 50px;
+}
+.image {
+float: right;
+
+margin-top: 50px;
+}
+
+
+.buttons button {
+  font-family: jost;
+  margin-right: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #BE4035;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.buttons button img {
+  width: 20px;
+  vertical-align: middle;
+}
+
+.h1 {
+  color: #454545;
+  font-size: 14pt;
+}
+
+.container2 {
+  margin: 50px 150px;
+
+}
+
+.plot-text {
+  color: #494945;
+  font-size: 18pt;
+  width: 1200px;
+}
+
+.plot-img img {
+  width: 1200px;
+  height: auto;
+  margin-top: 20px;
+}
+
+.container3 {
+  margin-top: 100px;
+  max-width: 1230px;
+  width: 100%;
+}
+
+.image-list {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 100px;
+  overflow-x: auto; 
+  scrollbar-width: none;
+  list-style: none;
+}
+
+.image-item {
+  padding: 20px;
+  width: 240px;
+  height: 320px;
+  object-fit: cover; 
+  filter: grayscale(100%);
+  transition: filter 0.5s ease, transform 0.5s ease;
+} 
+
+.image-item:hover{
+  filter: grayscale(0);
+  transform: scale(1.1);
+}
+
+.film-info {
+  margin-top: 10px;
+  text-align: left;
+}
+
+.film-info h3 {
+  font-size: 16pt;
+  margin-bottom: 5px;
+  color: #494945;
+}
+
+.film-info p {
+  color: #494945;
+  font-size: 13pt;
+  margin: 2px 0;
+}   
+
+.rectangle {
+  display: flex;
+  width: 1230px;
+  justify-content: space-between;
+}
+
+.rectangle2 {
+  width: 1230px;
+  margin-top: 70px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.top {
+  display: flex;
+  margin-right: 50px;
+  height: 280px;
+  width: 650px;
+  background-color: #DFDECE;
+}
+
+.number {
+  margin: 0px 50px 50px 50px;
+  font-size: 25pt;
+   color: #BE4035;
+}
+
+.rectangle-text {
+  color: #494945;
+    font-size: 13pt;
+  margin: 30px 50px 50px 0px;
+}
+
+.dogs {
+  display: flex;
+}
+
+.dogs-text {
+  font-size: 14pt;
+  color: #494945;
+  margin-left: 50px;
+  width: 600px;
+}
+.dogs-foto img{
+  margin-top: 20px;
+
+  float: left;
+  width: 550px;
+  height:auto;
+}
+footer {
+  margin-top: 8%;
+  background-color:  #BE4035;
+  color: #F0EEDD;
+  padding: 1em;
+  text-align: center;
+}

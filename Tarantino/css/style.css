@@ -1,0 +1,300 @@
+body {
+  max-width: 100%;
+  font-family: jost;
+}
+
+html {
+   scroll-behavior: smooth; 
+}
+.html {
+  margin: 0 auto;
+  max-width: 1500px;
+  height:100%;
+  background-color:#F0EEDD;
+  align-items: center;
+  font-family: Jost;
+}
+
+:root {
+  background-color: #F0EEDD;
+}
+
+a {
+  color: #494945;
+  text-decoration: none;
+  transition: color 0.3s linear;
+}
+
+  a:hover {
+  color: #BE4035;
+}
+
+header {
+  margin: 50px 170px 50px 150px;
+  background-color: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 50px;
+  margin-left: 5px;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-left: 50px;
+}
+
+nav ul li a {
+  color: #494945;
+  text-decoration: none;
+  font-family: 'Jost', sans-serif;
+  font-size: 15pt;
+}
+
+nav ul li a:hover {
+  color: #BE4035;
+}
+
+.center-image {
+  text-align: center;
+}
+
+.center-image img {
+  max-width: 100%; 
+  max-height: auto; 
+  width: 80%;
+  height: auto;
+}
+
+.container {
+  margin: 0px 150px;
+}
+
+
+.title {
+  display: flex;
+  align-items: center;
+}
+
+.h1 {
+    margin-top: 80px;
+  color: #454545;
+  font-size: 14pt;
+}
+
+.h2 {   
+    margin-top: 80px;
+  margin-left: auto;
+  font-size: 14pt;
+  transition: color 0.3s linear;
+}
+
+.slider {
+  max-width: 1600px;
+  width: 100%; 
+}
+
+.image-list {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 100px;
+  overflow-x: auto; 
+  scrollbar-width: none;
+  list-style: none;
+}
+
+.image-item {
+  padding: 20px;
+  width: 240px;
+  height: auto;
+  object-fit: cover; 
+  filter: grayscale(100%);
+  transition: filter 0.5s ease, transform 0.5s ease;
+} 
+
+.image-item:hover{
+  filter: grayscale(0);
+  transform: scale(1.1);
+}
+
+.film-info {
+  margin-top: 10px;
+  text-align: left;
+}
+
+.film-info h3 {
+  font-size: 16pt;
+  margin-bottom: 5px;
+  color: #494945;
+}
+
+.film-info p {
+  color: #494945;
+  font-size: 13pt;
+  margin: 2px 0;
+}   
+
+.bio-section {
+  display: flex;
+  justify-content: space-between;
+  width: 1230px;
+}
+
+.bio-left img {
+  width: 350px;
+  height: auto;
+  margin: 40px 10px 60px 0px;
+}
+
+.bio-right {
+  margin: 0px 50px 0px 100px;
+}
+
+.bio-right h2 {
+  font-family: Jost;
+  color: #494945;
+  font-size: 28pt; 
+  margin-bottom: 20px;
+}
+
+.bio-content {
+  color: #494945;
+  font-size: 16pt; 
+  line-height: 1.6;
+}
+
+.quote {
+  margin-top: 20px;
+  font-size: 17pt; 
+}
+
+.quote span {
+  color: #BE4035;
+}
+
+.rounded-button {
+  font-size: 20px;
+  background-color: transparent; 
+  border: 2px solid #BE4035;
+  color: #BE4035; 
+  padding: 11px 115px; 
+  border-radius: 20px; 
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.rounded-button:hover {
+  background-color: #BE4035; 
+  color: #E4E4DA;
+ 
+}
+
+.hover-text-one{
+  display: flex;
+  width: 1230px;
+
+}
+
+.hover-text-one2{
+  display: flex;
+  width: 1230px;
+}
+
+.hover-text-one figure {
+  width: 600px;
+  height: 320px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+
+}
+
+.award img {
+  opacity: 1;
+  width: auto;
+  height: 320px;
+}
+.hover-text-one figure figcaption h3 {
+  padding: 0.7em 1em;
+  color: #F0EEDD;
+  font-size: 2em;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.hover-text-one figure figcaption p {
+  padding: 5em 1.5em;
+  color: #F0EEDD;
+  font-size: 1.4em;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Эффект при наведении */
+figure.effect-text-three {
+  background: #494945;
+}
+figure.effect-text-three img {
+  transition: opacity 0.35s, transform 0.35s;
+  transform: scale(1.1);
+
+}
+figure.effect-text-three:hover img {
+  opacity: 0.1;
+  transform: translate3d(0,0,0);
+}
+
+figure.effect-text-three h3 {
+  position: relative;
+  overflow: hidden;
+}
+figure.effect-text-three h3::after {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: #F0EEDD;
+  content: '';
+  transition: transform 0.35s;
+  transform: translate3d(-100%,0,0);
+}
+figure.effect-text-three:hover h3::after {
+  transform: translate3d(0,0,0);
+}
+figure.effect-text-three p {
+  padding: 1em 0;
+  opacity: 0;
+  transition: opacity 0.35s, transform 0.35s;
+  transform: translate3d(100%,0,0);
+}
+figure.effect-text-three:hover p {
+  opacity: 1;
+  transform: translate3d(0,0,0);
+}
+
+footer {
+  margin-top: 8%;
+  background-color:  #BE4035;
+  color: #F0EEDD;
+  padding: 1em;
+  text-align: center;
+}
+
+
+
+
+
+
+
+ 
+    

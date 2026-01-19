@@ -1,0 +1,237 @@
+body {
+  max-width: 100%;
+  font-family: jost;
+}
+.html {
+    margin: 0 auto;
+  max-width:1500px;
+  height:100%;
+  background-color:#F0EEDD;
+  align-items: center;
+  font-family: Jost;
+}
+:root {
+  background-color: #F0EEDD;
+}
+
+html {
+  height:100%;
+ scroll-behavior: smooth; 
+}
+
+.html {
+  min-height:100%;
+background-color: #F0EEDD;
+}
+
+a {
+  color: #494945;
+  text-decoration: none;
+
+  transition: color 0.3s linear;
+}
+
+    a:hover {
+  color: #BE4035;
+}
+
+header {
+  margin: 50px 170px 50px 150px;
+  background-color: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 50px;
+  margin-left: 5px;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-left: 50px;
+}
+
+nav ul li a {
+  color: #494945;
+  text-decoration: none;
+  font-family: 'Jost', sans-serif;
+  font-size: 15pt;
+}
+
+nav ul li a:hover {
+  color: #BE4035;
+}
+
+.center-image {
+  text-align: center;
+}
+
+.center-image img {
+  max-width: 100%; 
+  max-height: auto; 
+  width: 80%;
+  height: auto;
+}
+
+.h1 {
+  color: #454545;
+  font-size: 16pt;
+  margin-top: 100px;
+}
+
+.container {
+  padding: 0px;
+  margin: 50px 180px;
+}
+
+.bio-section {
+  display: flex;
+  justify-content: space-between;
+  width: 1300px;
+}
+
+.bio-left img {
+  width: 350px;
+  height: auto;
+  margin: 20px 10px 20px 0px;
+}
+
+.bio-right {
+  margin: 0px 50px 0px 100px;
+}
+
+.bio-right h2 {
+  color: #494945;
+  font-size: 28pt; 
+  margin-bottom: 20px;
+}
+
+
+
+.bio-content {
+  color: #494945;
+  font-size: 16pt; 
+}
+
+.bio-content2 {
+  color: #494945;
+  font-size: 16pt;
+  width: 1250px; 
+}
+
+.quote {
+  margin-top: 20px;
+  font-size: 16pt; 
+  color: #BE4035;
+}
+
+.bio-content3 {
+  width: 1230px;
+  margin-top: 40px;
+}
+
+.first-movie {
+  display: flex;
+  width: 1230px;
+}
+
+.dogs {
+  float: right;
+}
+
+.dogs img {
+  width: 300px;
+  height: auto;
+  margin-top: 25px;
+  filter: grayscale(100%);
+  transition: filter 0.5s ease, transform 0.5s ease;
+}
+
+.dogs img:hover{
+  filter: grayscale(0);
+  transform: scale(1.1);
+}
+
+.dogs-text {
+  float: left;
+  color: #494945;
+  font-size: 16pt;
+  margin-right: 100px;
+}
+
+.critic {
+  display: flex;
+  width: 1230px;
+}
+
+.critic-foto {
+  float: left;
+}
+
+.critic-foto img {
+  width: 300px;
+  height: auto;
+  margin-top: 25px;
+}
+
+.critic-text {
+  float: right;
+  color: #494945;
+  font-size: 16pt;
+  margin-left: 100px;
+}
+
+
+.years {
+  display: flex;
+  justify-content: space-between;
+    width: 1230px;
+}
+  
+.year-box {
+  width: 200px;
+  height: 180px;
+  background-color:#494945;
+  color: #E4E4DA;
+  padding: 40pt 30pt ;
+  margin: 20px 20px 20px 0px;
+
+
+  transition: background-color 0.3s, transform 0.5s ease;
+}
+
+.year-box:hover {
+    background-color:  #BE4035 ;
+  transform: scale(1.1)
+}
+
+.year-box p {
+  float: left;
+  color: #E4E4DA;
+  font-size: 14pt;
+  margin-top: 10px;
+}
+
+.career-text {
+  color: #494945;
+  font-size: 16pt;
+  width: 1250px;
+  margin-top: 50px;
+}
+
+footer {
+
+  margin-top: 8%;
+  background-color:  #BE4035;
+  color: #F0EEDD;
+  padding: 1em;
+  text-align: center;
+}
